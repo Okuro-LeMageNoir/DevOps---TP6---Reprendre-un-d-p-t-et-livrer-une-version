@@ -3,8 +3,8 @@ A Exercice for mr SEGA Sylla
 
 ____
 Auteurs : 
-- BATRAH AYham
-- TOTOV Daniel
+- BATRAH Ayham / Aka OkuroLeMageNoir
+- TOTOV Daniel / Aka Thegyuonthestage
 Enseignant :
 - SEGA Syla
 __
