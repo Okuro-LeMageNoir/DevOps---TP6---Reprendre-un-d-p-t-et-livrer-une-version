@@ -3,6 +3,7 @@
 
 - Pas de FastForward ; Il est important de garder une certaine lisibilité.
 - Les messages des commits doivent être typé
+- Les pull se font a travers un Pull-Request; Une seule approbation.
 
 ## Commits conventionnés : 
 - Aucune régle précise n'est a l'oeuvre ici autrement que le respect des conventions de commit convotionné. **Soyez assez claire dans les message de ce que vous venez de faire**
