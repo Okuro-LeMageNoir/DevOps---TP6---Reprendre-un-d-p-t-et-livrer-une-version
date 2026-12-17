@@ -48,3 +48,20 @@ ___
 ## Coup de balais sur clé Ⓞ═╦╗
 Dans le cas ou le depot aurait été publique , il est tout a fait possible que n'importe qui ai pu consulter le repos et recuperer la clé.
 Dans ce cas nettoyer l'historique n'est pas assez , il faudrais se debarrasser des clé et en avoir de nouvelles en cas d'activité externe sur le repo.
+
+## Étude de la branche test-marc :
+
+test-marc est une branche avec uniquement une difference sur un commentaire , on le merge avec une branche faite pour ticket puis on se debarasse du commentaire
+
+~/Documents/Esaip/Numérique/DevOps/Eval/inventaire-legacy main* 26s
+❯ git diff origin/main test-marc
+diff --git a/src/Stock.java b/src/Stock.java
+index 1b0b538..34c8244 100644
+--- a/src/Stock.java
++++ b/src/Stock.java
+@@ -14,3 +14,4 @@ public class Stock {
+         return quantite;
+     }
+ }
++// essai
+
